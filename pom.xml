@@ -9,6 +9,7 @@
     <packaging>pom</packaging>
     <modules>
         <module>com.freeing.common.chian</module>
+        <module>com.freeing.common.pipeline</module>
     </modules>
 
     <version>1.0</version>

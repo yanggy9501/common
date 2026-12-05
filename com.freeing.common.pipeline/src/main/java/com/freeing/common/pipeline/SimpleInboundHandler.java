@@ -22,5 +22,13 @@ public abstract class SimpleInboundHandler<I> extends ProcessInBoundHandlerAdapt
     }
 
 
+    /**
+     * 开发外部实现 handler
+     * beforeProcess，doProcess，process 内部实现
+     *
+     * @param ctx
+     * @param inputParams
+     * @throws Exception
+     */
     public abstract void handle(ProcessHandlerContext ctx, I inputParams) throws Exception;
 }

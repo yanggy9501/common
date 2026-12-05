@@ -12,6 +12,11 @@ public interface ProcessHandlerContext extends ProcessInboundInvoker {
      */
     ProcessHandler handler();
 
+    /**
+     * 执行下一个 handler
+     * @param msg 消息
+     * @return
+     */
     @Override
     ProcessHandlerContext fireDoProcess(Object msg);
 
